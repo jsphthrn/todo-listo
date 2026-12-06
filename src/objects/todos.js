@@ -12,7 +12,5 @@ class Todo extends Note {
 
     }
 
-    
-
 
 }

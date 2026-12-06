@@ -20,6 +20,7 @@ export default {
       template: "./src/page.html",
     }),
   ],
+   
   module: {
     rules: [
       {

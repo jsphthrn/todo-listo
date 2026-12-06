@@ -2,10 +2,10 @@ class Checklist {
 
     constructor (title, description, tasks) {
 
-        this.title = title;
-        this.description = description;
-        this.tasks = tasks;
-        this._id = crypto.randomUUID();
+        this.title = title;  // string
+        this.description = description; // string
+        this.tasks = tasks; // array with task title and ID
+        this._id = crypto.randomUUID(); 
 
     }
 
