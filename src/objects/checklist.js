@@ -1,4 +1,4 @@
-class Checklist {
+export class Checklist {
 
     constructor (title, description, tasks) {
 

@@ -1,13 +1,17 @@
+import { Project } from "./project.js";
+
 export class User {
 
     constructor (username, name, email) {
 
+        
         this.username = username;
         this.name = name;
         this.email = email;
         this.notes = []; // array with note objects
         this.todos = []; // array with task objects.
-        this.projects = [] // array with project objects.
+        let defaultProject = new Project ("default", "", this.todos, null, null, null);
+        this.projects = [defaultProject] // array with project objects.
         this.checklist = [] // array with checklist objects.
 
     }
@@ -48,6 +52,12 @@ export class User {
 
         this.checklist.push(newChecklist);
 
-    } 
+    }
+
+    addProject (newProject) {
+
+        this.projects.push(newProject);
+
+    }
 
 }
